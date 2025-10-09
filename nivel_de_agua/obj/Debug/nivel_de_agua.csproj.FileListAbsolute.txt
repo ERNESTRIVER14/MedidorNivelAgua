@@ -1,0 +1,10 @@
+C:\SMC\nivel_de_agua\bin\Debug\nivel_de_agua.exe.config
+C:\SMC\nivel_de_agua\bin\Debug\nivel_de_agua.exe
+C:\SMC\nivel_de_agua\bin\Debug\nivel_de_agua.pdb
+C:\SMC\nivel_de_agua\obj\Debug\nivel_de_agua.csproj.AssemblyReference.cache
+C:\SMC\nivel_de_agua\obj\Debug\nivel_de_agua.Form1.resources
+C:\SMC\nivel_de_agua\obj\Debug\nivel_de_agua.Properties.Resources.resources
+C:\SMC\nivel_de_agua\obj\Debug\nivel_de_agua.csproj.GenerateResource.cache
+C:\SMC\nivel_de_agua\obj\Debug\nivel_de_agua.csproj.CoreCompileInputs.cache
+C:\SMC\nivel_de_agua\obj\Debug\nivel_de_agua.exe
+C:\SMC\nivel_de_agua\obj\Debug\nivel_de_agua.pdb
