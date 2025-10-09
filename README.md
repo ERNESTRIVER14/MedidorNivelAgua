@@ -1,6 +1,6 @@
 # MedidorNivelAgua
 Medidor de nivel de agua mediante un potenciometro conectado a un arduino con interfaz grafica en C#.
-Interfaz grafica en la que puedes ver visualmente por medio de una barra de estado el porcentaje de llenado de un envase o cilindro tambien te da algunos factores como el error absoluto,relativo, el potencioetro contiene un flotador y conforme este se eleve o disminuya el potenciometro conectado al arduino tendra una variacion y se vera en la interfaz grafica.
+Interfaz grafica en la que puedes ver visualmente por medio de una barra de estado el porcentaje de llenado de un envase o cilindro tambien te da algunos factores como el error absoluto,relativo, sensibilidad y resolucion el potenciometro contiene un flotador y conforme este se eleve o disminuya el potenciometro conectado al arduino tendra una variacion y se vera en la interfaz grafica.
 Breve resumen del propósito y funcionamiento.
 ## Tecnologías utilizadas
 - C# y Arduino
